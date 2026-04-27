@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NIDO Imobiliare | Agenție Imobiliară București</title>
+    <meta name="description" content="buy, sell, rent properties in Bucharest. NIDO Imobiliare vă ajută să găsiți proprietatea perfectă.">
+    
+    <!-- Open Graph tags -->
+    <meta property="og:title" content="NIDO Imobiliare | Agenție Imobiliară București">
+    <meta property="og:description" content="Găsește proprietatea potrivită pentru tine cu NIDO Imobiliare.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://nidoimobiliare.ro/">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80">
+    
+    <!-- Twitter Cards -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="NIDO Imobiliare | Agenție Imobiliară București">
+    <meta name="twitter:description" content="Găsește proprietatea potrivită pentru tine cu NIDO Imobiliare.">
+    <meta name="twitter:image" content="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- JSON-LD Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "RealEstateAgent",
+      "name": "NIDO Imobiliare",
+      "image": "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+      "@id": "",
+      "url": "https://nidoimobiliare.ro",
+      "telephone": "+40700000000",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Strada Poștașului 27B",
+        "addressLocality": "București",
+        "addressCountry": "RO"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 44.4268,
+        "longitude": 26.1025
+      }
+    }
+    </script>
+</head>
+<body>
+    <!-- Preloader -->
+    <div id="preloader" class="preloader">
+        <div class="loader-content">
+            <span class="logo-nido">NIDO</span>
+            <div class="loading-bar"></div>
+        </div>
+    </div>
+
+    <!-- Sticky Mobile CTA Bar -->
+    <div class="mobile-cta-bar">
+        <a href="tel:+40700000000" class="mobile-cta-btn"><span class="icon">📞</span> <span data-i18n="call">CALL</span></a>
+        <a href="https://wa.me/40700000000" class="mobile-cta-btn whatsapp-btn"><span class="icon">💬</span> WhatsApp</a>
+        <a href="#contact" class="mobile-cta-btn"><span class="icon">✉️</span> <span data-i18n="contact_short">CONTACT</span></a>
+    </div>
+
+    <!-- Header -->
+    <header id="header" class="header">
+        <div class="container header-container">
+            <a href="#" class="logo">
+                <span class="logo-nido">NIDO</span> <span class="logo-imobiliare">IMOBILIARE</span>
+            </a>
+            
+            <nav class="nav-menu">
+                <ul class="nav-list">
+                    <li><a href="#home" data-i18n="nav_home">Home</a></li>
+                    <li><a href="#properties" data-i18n="nav_properties">Properties</a></li>
+                    <li><a href="#services" data-i18n="nav_services">Services</a></li>
+                    <li><a href="#about" data-i18n="nav_about">About</a></li>
+                    <li><a href="#contact" data-i18n="nav_contact">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <div class="lang-toggle">
+                    <button id="lang-ro" class="lang-btn active">RO</button>
+                    <span class="lang-divider">|</span>
+                    <button id="lang-en" class="lang-btn">EN</button>
+                </div>
+                <button class="mobile-menu-toggle" aria-label="Toggle Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <h1 class="hero-title" data-i18n="hero_headline">Găsește proprietatea potrivită pentru tine</h1>
+            <p class="hero-subtitle" data-i18n="hero_sub">Experiență premium în imobiliare.</p>
+            <div class="hero-actions">
+                <a href="tel:+40700000000" class="btn btn-primary" data-i18n="btn_call_now">CALL NOW</a>
+                <a href="#contact" class="btn btn-secondary" data-i18n="btn_request_offer">REQUEST OFFER</a>
+                <a href="https://wa.me/40700000000" class="btn btn-whatsapp" target="_blank">
+                    <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 0 0-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
+                    WHATSAPP
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Properties Section -->
+    <section id="properties" class="section bg-light">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" data-i18n="properties_title">Proprietăți Reprezentative</h2>
+                <div class="section-divider"></div>
+            </div>
+            
+            <div class="property-grid">
+                <!-- Property Card 1 -->
+                <div class="property-card fade-up">
+                    <div class="property-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=800&q=80" alt="Apartament Titan" class="property-img" loading="lazy">
+                        <div class="property-badge" data-i18n="badge_sale">De vânzare</div>
+                    </div>
+                    <div class="property-content">
+                        <h3 class="property-title">Apartament 3 camere</h3>
+                        <p class="property-location"><span class="icon">📍</span> Titan, București</p>
+                        <p class="property-desc" data-i18n="prop1_desc">Apartament spațios, complet decomandat, ideal pentru familii, finisaje premium.</p>
+                        <div class="property-footer">
+                            <span class="property-price">€120,000</span>
+                            <a href="#contact" class="btn btn-outline" data-i18n="btn_details">Detalii</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Property Card 2 -->
+                <div class="property-card fade-up" style="transition-delay: 0.1s;">
+                    <div class="property-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=800&q=80" alt="Apartament Pallady" class="property-img" loading="lazy">
+                        <div class="property-badge badge-rent" data-i18n="badge_rent">De închiriat</div>
+                    </div>
+                    <div class="property-content">
+                        <h3 class="property-title">Apartament 2 camere</h3>
+                        <p class="property-location"><span class="icon">📍</span> Pallady, București</p>
+                        <p class="property-desc" data-i18n="prop2_desc">Apartament modern într-un complex nou, complet mobilat și utilat, gata de mutare.</p>
+                        <div class="property-footer">
+                            <span class="property-price">€540<span class="price-period" data-i18n="price_month">/lună</span></span>
+                            <a href="#contact" class="btn btn-outline" data-i18n="btn_details">Detalii</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Property Card 3 -->
+                <div class="property-card fade-up" style="transition-delay: 0.2s;">
+                    <div class="property-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=800&q=80" alt="Vilă Ilfov" class="property-img" loading="lazy">
+                        <div class="property-badge" data-i18n="badge_sale">De vânzare</div>
+                    </div>
+                    <div class="property-content">
+                        <h3 class="property-title">Vilă Modernă 4 camere</h3>
+                        <p class="property-location"><span class="icon">📍</span> Popești-Leordeni, Ilfov</p>
+                        <p class="property-desc" data-i18n="prop3_desc">Vilă cu arhitectură modernă, curte proprie, zonă liniștită, ideală pentru locuit.</p>
+                        <div class="property-footer">
+                            <span class="property-price">€210,000</span>
+                            <a href="#contact" class="btn btn-outline" data-i18n="btn_details">Detalii</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-5">
+                <a href="#contact" class="btn btn-primary" data-i18n="btn_view_all">Vezi Toate Proprietățile</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="section">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2 class="section-title" data-i18n="services_title">Serviciile Noastre</h2>
+                <div class="section-divider center-divider"></div>
+                <p class="section-subtitle" data-i18n="services_subtitle">Soluții imobiliare complete, adaptate nevoilor dumneavoastră.</p>
+            </div>
+            
+            <div class="services-grid">
+                <div class="service-card fade-up">
+                    <div class="service-icon">🏢</div>
+                    <h3 class="service-title" data-i18n="service1_title">Vânzări Proprietăți</h3>
+                    <p class="service-desc" data-i18n="service1_desc">Vă ghidăm pas cu pas în procesul de vânzare pentru a obține cel mai bun preț într-un timp optim, asigurând o tranzacție sigură și eficientă.</p>
+                </div>
+                
+                <div class="service-card fade-up" style="transition-delay: 0.1s;">
+                    <div class="service-icon">🔑</div>
+                    <h3 class="service-title" data-i18n="service2_title">Închirieri Proprietăți</h3>
+                    <p class="service-desc" data-i18n="service2_desc">Găsim chiriașul ideal pentru proprietatea dumneavoastră sau locuința perfectă pentru nevoile dumneavoastră, cu contracte securizate.</p>
+                </div>
+                
+                <div class="service-card fade-up" style="transition-delay: 0.2s;">
+                    <div class="service-icon">📊</div>
+                    <h3 class="service-title" data-i18n="service3_title">Evaluare Imobiliară</h3>
+                    <p class="service-desc" data-i18n="service3_desc">Oferim evaluări precise bazate pe analize de piață actualizate, pentru a poziționa corect proprietatea pe piață.</p>
+                </div>
+                
+                <div class="service-card fade-up" style="transition-delay: 0.3s;">
+                    <div class="service-icon">📈</div>
+                    <h3 class="service-title" data-i18n="service4_title">Consultanță Investiții</h3>
+                    <p class="service-desc" data-i18n="service4_desc">Asistență dedicată pentru investitori, identificând oportunități cu randament ridicat în piața imobiliară din București.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lead Capture Section (Critical) -->
+    <section class="lead-capture section bg-navy text-white">
+        <div class="container">
+            <div class="lead-grid">
+                <div class="lead-content fade-up">
+                    <h2 class="lead-title" data-i18n="lead_title1">Cauți o proprietate?</h2>
+                    <h2 class="lead-title gold-text" data-i18n="lead_title2">Vrei să vinzi rapid?</h2>
+                    <p class="lead-desc" data-i18n="lead_desc">Echipa noastră de experți este pregătită să îți ofere cele mai bune soluții imobiliare. Contactează-ne acum pentru o evaluare gratuită sau pentru a discuta despre următoarea ta investiție.</p>
+                    
+                    <div class="lead-buttons">
+                        <a href="tel:+40700000000" class="btn btn-primary"><span class="icon">📞</span> <span data-i18n="btn_call">Sună Acum</span></a>
+                        <a href="https://wa.me/40700000000" class="btn btn-whatsapp" target="_blank"><span class="icon">💬</span> WhatsApp</a>
+                    </div>
+                </div>
+                
+                <div class="lead-form-wrapper fade-up" style="transition-delay: 0.2s;">
+                    <div class="form-card">
+                        <h3 class="form-title" data-i18n="form_title">Solicită Consultanță</h3>
+                        <form id="contactForm" class="contact-form" onsubmit="event.preventDefault(); alert('Mesaj trimis cu succes! Te vom contacta în curând.');">
+                            <div class="form-group">
+                                <label for="name" data-i18n="form_name">Nume complet</label>
+                                <input type="text" id="name" required placeholder="Ion Popescu">
+                            </div>
+                            <div class="form-group">
+                                <label for="phone" data-i18n="form_phone">Telefon</label>
+                                <input type="tel" id="phone" required placeholder="07XX XXX XXX">
+                            </div>
+                            <div class="form-group">
+                                <label for="intent" data-i18n="form_intent">Doresc să...</label>
+                                <select id="intent" required>
+                                    <option value="buy" data-i18n="form_intent_buy">Cumpăr</option>
+                                    <option value="sell" data-i18n="form_intent_sell">Vând</option>
+                                    <option value="rent" data-i18n="form_intent_rent">Închiriez</option>
+                                </select>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-block" data-i18n="btn_submit">Trimite Cererea</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="about" class="section bg-light">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2 class="section-title" data-i18n="gallery_title">Portofoliu & Stil de viață</h2>
+                <div class="section-divider center-divider"></div>
+            </div>
+            
+            <div class="gallery-grid">
+                <a href="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=80" class="gallery-item fade-up" target="_blank">
+                    <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=600&q=80" alt="Interior modern" loading="lazy">
+                </a>
+                <a href="https://images.unsplash.com/photo-1600566753376-12c8ab7fb75b?auto=format&fit=crop&w=1200&q=80" class="gallery-item fade-up" style="transition-delay: 0.1s;" target="_blank">
+                    <img src="https://images.unsplash.com/photo-1600566753376-12c8ab7fb75b?auto=format&fit=crop&w=600&q=80" alt="Bucătărie premium" loading="lazy">
+                </a>
+                <a href="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=80" class="gallery-item fade-up" style="transition-delay: 0.2s;" target="_blank">
+                    <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=600&q=80" alt="Living spațios" loading="lazy">
+                </a>
+                <a href="https://images.unsplash.com/photo-1600573472550-8090b5e0745e?auto=format&fit=crop&w=1200&q=80" class="gallery-item fade-up" style="transition-delay: 0.3s;" target="_blank">
+                    <img src="https://images.unsplash.com/photo-1600573472550-8090b5e0745e?auto=format&fit=crop&w=600&q=80" alt="Clădire rezidențială" loading="lazy">
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section class="section">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2 class="section-title" data-i18n="reviews_title">Ce Spun Clienții Noștri</h2>
+                <div class="section-divider center-divider"></div>
+            </div>
+            
+            <div class="reviews-slider fade-up">
+                <div class="review-card">
+                    <div class="stars">★★★★★</div>
+                    <p class="review-text">"Profesioniști și foarte rapizi. Au găsit exact apartamentul pe care îl căutam în zona Titan."</p>
+                    <p class="review-author">- Andrei M.</p>
+                </div>
+                <div class="review-card">
+                    <div class="stars">★★★★★</div>
+                    <p class="review-text">"Very helpful and transparent agency. They guided me through the entire buying process."</p>
+                    <p class="review-author">- Sarah J.</p>
+                </div>
+                <div class="review-card">
+                    <div class="stars">★★★★★</div>
+                    <p class="review-text">"Great experience buying my apartment. Recomand cu toată încrederea echipa NIDO."</p>
+                    <p class="review-author">- Elena C.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location & Contact Section -->
+    <section id="contact" class="section bg-light">
+        <div class="container">
+            <div class="contact-grid">
+                <!-- Location -->
+                <div class="location-content fade-up">
+                    <h2 class="section-title" data-i18n="location_title">Locația Noastră</h2>
+                    <div class="section-divider"></div>
+                    <div class="contact-info-list">
+                        <div class="contact-item">
+                            <span class="icon">📍</span>
+                            <div>
+                                <strong>Adresă:</strong>
+                                <p>Strada Poștașului 27B, București</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <span class="icon">📞</span>
+                            <div>
+                                <strong>Telefon:</strong>
+                                <p><a href="tel:+40700000000">+40 700 000 000</a></p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <span class="icon">✉️</span>
+                            <div>
+                                <strong>Email:</strong>
+                                <p><a href="mailto:contact@nidoimobiliare.ro">contact@nidoimobiliare.ro</a></p>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="https://maps.google.com/maps?q=Strada+Poștașului+27B,+București" target="_blank" class="btn btn-outline mt-3" data-i18n="btn_directions">Obține Indicații</a>
+                </div>
+                
+                <!-- Map -->
+                <div class="map-wrapper fade-up" style="transition-delay: 0.2s;">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2849.2086884639537!2d26.1705608!3d44.4082522!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x40b1febb16315ee3%3A0x6b0c20a440e2cfce!2sStr.%20Po%C8%99ta%C8%99ului%2027b%2C%20Bucure%C8%99ti%20032555!5e0!3m2!1sen!2sro!4v1700000000000!5m2!1sen!2sro" 
+                        width="100%" 
+                        height="400" 
+                        style="border:0;" 
+                        allowfullscreen="" 
+                        loading="lazy" 
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer bg-navy text-white">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="logo text-white">
+                        <span class="logo-nido">NIDO</span> <span class="logo-imobiliare gold-text">IMOBILIARE</span>
+                    </a>
+                    <p class="footer-desc mt-3" data-i18n="footer_desc">Agenție imobiliară premium în București. Vă ajutăm să vindeți, să cumpărați sau să închiriați proprietăți la cele mai înalte standarde.</p>
+                </div>
+                
+                <div class="footer-links">
+                    <h4 data-i18n="footer_links_title">Link-uri Rapide</h4>
+                    <ul>
+                        <li><a href="#home" data-i18n="nav_home">Home</a></li>
+                        <li><a href="#properties" data-i18n="nav_properties">Proprietăți</a></li>
+                        <li><a href="#services" data-i18n="nav_services">Servicii</a></li>
+                        <li><a href="#contact" data-i18n="nav_contact">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; <span id="year"></span> NIDO Imobiliare. Toate drepturile rezervate.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Chatbot Widget -->
+    <div id="chatbot-widget" class="chatbot-widget">
+        <button id="chatbot-toggle" class="chatbot-toggle" aria-label="Toggle Chat">
+            <span class="chat-icon">🤖</span>
+        </button>
+        <div id="chatbot-window" class="chatbot-window hidden">
+            <div class="chat-header">
+                <span class="chat-title">NIDO AI</span>
+                <button id="chat-close" class="chat-close">&times;</button>
+            </div>
+            <div class="chat-body" id="chat-body">
+                <div class="chat-msg bot-msg">
+                    <p data-i18n="chat_welcome">Bună! Cu ce te pot ajuta astăzi?</p>
+                </div>
+                <!-- Quick replies container -->
+                <div class="chat-quick-replies" id="chat-quick-replies">
+                    <button class="quick-reply" data-i18n="chat_qr_buy">Vreau să cumpăr</button>
+                    <button class="quick-reply" data-i18n="chat_qr_rent">Vreau să închiriez</button>
+                    <button class="quick-reply" data-i18n="chat_qr_sell">Vreau să vând</button>
+                </div>
+            </div>
+            <div class="chat-footer">
+                <input type="text" id="chat-input" placeholder="Scrie un mesaj..." data-i18n-placeholder="chat_placeholder">
+                <button id="chat-send">➤</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
